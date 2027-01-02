@@ -82,6 +82,9 @@ BOARD_MKBOOTIMG_ARGS += --dtb_offset $(BOARD_DTB_OFFSET)
 BOARD_MKBOOTIMG_ARGS += --header_version $(BOARD_BOOT_HEADER_VERSION)
 BOARD_MKBOOTIMG_ARGS += --dtb $(TARGET_PREBUILT_DTB)
 
+# Kernel Modules
+BOARD_RECOVERY_KERNEL_MODULES += $(wildcard $(DEVICE_PATH)/recovery/root/vendor/lib/modules/*.ko)
+
 # AB
 AB_OTA_UPDATER := true
 
